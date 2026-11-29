@@ -1,0 +1,17 @@
+name: Wan
+version: 0.1.0
+schema: v1
+metadata:
+  description: Create Wan video clips and check the same task.
+  author: Ace Data Cloud
+  iconUrl: https://cdn.acedata.cloud/a033884259.png
+  tags: wan, video, animation, mcp
+  sourceCodeUrl: https://github.com/AceDataCloud/ContinueIntegrations/tree/main/blocks/wan
+mcpServers:
+  - name: Wan by Ace Data Cloud
+    faviconUrl: https://cdn.acedata.cloud/a033884259.png
+    type: streamable-http
+    url: https://wan.mcp.acedata.cloud/mcp
+    requestOptions:
+      headers:
+        Authorization: Bearer ${{ secrets.ACEDATACLOUD_API_TOKEN }}

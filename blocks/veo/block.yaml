@@ -1,0 +1,17 @@
+name: Veo
+version: 0.1.0
+schema: v1
+metadata:
+  description: Create Veo video clips and check the same task.
+  author: Ace Data Cloud
+  iconUrl: https://cdn.acedata.cloud/8nxyy9.jpg
+  tags: veo, video, image to video, mcp
+  sourceCodeUrl: https://github.com/AceDataCloud/ContinueIntegrations/tree/main/blocks/veo
+mcpServers:
+  - name: Veo by Ace Data Cloud
+    faviconUrl: https://cdn.acedata.cloud/8nxyy9.jpg
+    type: streamable-http
+    url: https://veo.mcp.acedata.cloud/mcp
+    requestOptions:
+      headers:
+        Authorization: Bearer ${{ secrets.ACEDATACLOUD_API_TOKEN }}

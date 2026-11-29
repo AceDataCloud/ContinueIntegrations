@@ -1,0 +1,17 @@
+name: Google Search
+version: 0.1.0
+schema: v1
+metadata:
+  description: Search the web and return structured Google results.
+  author: Ace Data Cloud
+  iconUrl: https://cdn.acedata.cloud/27e11e555d.png
+  tags: google search, serp, web search, mcp, search
+  sourceCodeUrl: https://github.com/AceDataCloud/ContinueIntegrations/tree/main/blocks/serp
+mcpServers:
+  - name: Google Search by Ace Data Cloud
+    faviconUrl: https://cdn.acedata.cloud/27e11e555d.png
+    type: streamable-http
+    url: https://serp.mcp.acedata.cloud/mcp
+    requestOptions:
+      headers:
+        Authorization: Bearer ${{ secrets.ACEDATACLOUD_API_TOKEN }}

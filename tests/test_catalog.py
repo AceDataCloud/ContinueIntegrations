@@ -12,7 +12,7 @@ class ServiceBlockCatalogTests(unittest.TestCase):
         catalog = json.loads((ROOT / "catalog.json").read_text())
         self.assertEqual(
             {service["slug"] for service in catalog["services"]},
-            {"suno", "seedance", "happyhorse", "gpt-image", "nano-banana", "acemusic"},
+            {"suno", "seedance", "happyhorse", "gpt-image", "nano-banana", "acemusic", "veo", "serp", "seedream", "wan"},
         )
         for service in catalog["services"]:
             directory = ROOT / "blocks" / service["slug"]
@@ -27,9 +27,13 @@ class ServiceBlockCatalogTests(unittest.TestCase):
                 text = (directory / filename).read_text()
                 self.assertIn("General application", text)
                 self.assertIn("Initialize General Application", text)
-                self.assertIn("task_id", text)
-                self.assertIn(service["generate_tool"], text)
-                self.assertIn(service["query_tool"], text)
+                if service["category"] == "search":
+                    self.assertIsNone(service["query_tool"])
+                    self.assertIn(service["search_tool"], text)
+                else:
+                    self.assertIn("task_id", text)
+                    self.assertIn(service["generate_tool"], text)
+                    self.assertIn(service["query_tool"], text)
                 self.assertIn("Hub", text)
                 urls = re.findall(r"https://platform\.acedata\.cloud/[^)\s]+", text)
                 self.assertGreaterEqual(len(urls), 2)
