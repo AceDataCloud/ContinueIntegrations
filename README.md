@@ -4,7 +4,7 @@ Install only the service you need: each directory contains an independently load
 
 **Published local installation files — not a Continue Hub listing.** Download one service YAML or its English/Chinese ZIP from the [official source release](https://github.com/AceDataCloud/ContinueIntegrations/releases/latest). Current Continue has removed Hub loading; this release does not mean users can search the official Hub and install them. See [distribution evidence](docs/distribution.md).
 
-The block name is the product name shown in the catalog. Each block keeps its existing MCP server name because Continue uses it to construct tool identifiers used by permissions and workflows.
+The block name is the product name shown in the catalog. Veo, Google Search, Seedream and Wan are independent source candidates. Use their linked YAML files for local testing. Each block keeps its existing MCP server name because Continue uses it to construct tool identifiers used by permissions and workflows.
 
 | Service | Independent block and guide | Existing runtime source |
 | --- | --- | --- |
@@ -14,6 +14,10 @@ The block name is the product name shown in the catalog. Each block keeps its ex
 | HappyHorse | [happyhorse](blocks/happyhorse) | [HappyHorseMCP](https://github.com/AceDataCloud/HappyHorseMCP) |
 | GPT Image | [gpt-image](blocks/gpt-image) | [OpenAIMCP](https://github.com/AceDataCloud/OpenAIMCP) |
 | Nano Banana | [nano-banana](blocks/nano-banana) | [NanoBananaMCP](https://github.com/AceDataCloud/NanoBananaMCP) |
+| Veo | [veo source candidate](blocks/veo) | [VeoMCP](https://github.com/AceDataCloud/VeoMCP) |
+| Google Search | [serp source candidate](blocks/serp) | [SerpMCP](https://github.com/AceDataCloud/SerpMCP) |
+| Seedream | [seedream source candidate](blocks/seedream) | [SeedreamMCP](https://github.com/AceDataCloud/SeedreamMCP) |
+| Wan | [wan source candidate](blocks/wan) | [WanMCP](https://github.com/AceDataCloud/WanMCP) |
 
 Use your own Ace account and API token. Model access, tool permission and current prices must be checked before a real operation. Generation can be billed; task polling uses the same returned ID. No successful Continue generation, official listing or commercial conversion is claimed.
 

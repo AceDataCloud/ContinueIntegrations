@@ -1,0 +1,17 @@
+name: Seedream
+version: 0.1.0
+schema: v1
+metadata:
+  description: Create Seedream images and check the same task.
+  author: Ace Data Cloud
+  iconUrl: https://cdn.acedata.cloud/9egrbn.png
+  tags: seedream, image, image editing, mcp
+  sourceCodeUrl: https://github.com/AceDataCloud/ContinueIntegrations/tree/main/blocks/seedream
+mcpServers:
+  - name: Seedream by Ace Data Cloud
+    faviconUrl: https://cdn.acedata.cloud/9egrbn.png
+    type: streamable-http
+    url: https://seedream.mcp.acedata.cloud/mcp
+    requestOptions:
+      headers:
+        Authorization: Bearer ${{ secrets.ACEDATACLOUD_API_TOKEN }}
