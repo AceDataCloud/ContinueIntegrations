@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "as_of": "2026-10-19",
+  "as_of": "2026-11-30",
   "publisher": "Ace Data Cloud",
-  "distribution": "six published local-file blocks and four independent source candidates",
+  "distribution": "ten published local-file blocks",
   "services": [
     {
       "slug": "suno",
@@ -220,10 +220,10 @@
       "endpoint_url": "https://veo.mcp.acedata.cloud/mcp",
       "local_install_path": ".continue/mcpServers/veo-acedatacloud.yaml",
       "official_listing": null,
-      "status": "candidate_local_block_hub_unavailable",
+      "status": "published_local_block_hub_unavailable",
       "icon_url": "https://cdn.acedata.cloud/8nxyy9.jpg",
       "block_version": "0.1.0",
-      "release_download": null,
+      "release_download": "https://github.com/AceDataCloud/ContinueIntegrations/releases/latest/download/veo-by-acedatacloud.continue.yaml",
       "server_name": "Veo by Ace Data Cloud",
       "generate_tool": "veo_text_to_video"
     },
@@ -250,10 +250,10 @@
       "endpoint_url": "https://serp.mcp.acedata.cloud/mcp",
       "local_install_path": ".continue/mcpServers/serp-acedatacloud.yaml",
       "official_listing": null,
-      "status": "candidate_local_block_hub_unavailable",
+      "status": "published_local_block_hub_unavailable",
       "icon_url": "https://cdn.acedata.cloud/27e11e555d.png",
       "block_version": "0.1.0",
-      "release_download": null,
+      "release_download": "https://github.com/AceDataCloud/ContinueIntegrations/releases/latest/download/serp-by-acedatacloud.continue.yaml",
       "server_name": "Google Search by Ace Data Cloud",
       "search_tool": "serp_google_search"
     },
@@ -281,10 +281,10 @@
       "endpoint_url": "https://seedream.mcp.acedata.cloud/mcp",
       "local_install_path": ".continue/mcpServers/seedream-acedatacloud.yaml",
       "official_listing": null,
-      "status": "candidate_local_block_hub_unavailable",
+      "status": "published_local_block_hub_unavailable",
       "icon_url": "https://cdn.acedata.cloud/9egrbn.png",
       "block_version": "0.1.0",
-      "release_download": null,
+      "release_download": "https://github.com/AceDataCloud/ContinueIntegrations/releases/latest/download/seedream-by-acedatacloud.continue.yaml",
       "server_name": "Seedream by Ace Data Cloud",
       "generate_tool": "seedream_generate_image"
     },
@@ -312,10 +312,10 @@
       "endpoint_url": "https://wan.mcp.acedata.cloud/mcp",
       "local_install_path": ".continue/mcpServers/wan-acedatacloud.yaml",
       "official_listing": null,
-      "status": "candidate_local_block_hub_unavailable",
+      "status": "published_local_block_hub_unavailable",
       "icon_url": "https://cdn.acedata.cloud/a033884259.png",
       "block_version": "0.1.0",
-      "release_download": null,
+      "release_download": "https://github.com/AceDataCloud/ContinueIntegrations/releases/latest/download/wan-by-acedatacloud.continue.yaml",
       "server_name": "Wan by Ace Data Cloud",
       "generate_tool": "wan_generate_video"
     }
