@@ -22,9 +22,7 @@ Source: [Continue configuration guide](https://docs.continue.dev/customize/deep-
 
 ![Copy an API key or open Manage Keys](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/get-api-key-en.png)
 
-![Create a separate key](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png)
-
-These redacted account screenshots come from the published Suno for Dify guide; the account Key controls are shared. They are not Continue authorization screenshots. Copy the raw API token, without `Bearer ` or quotes. An account-management `platform-...` token is not the service token.
+This redacted account screenshot comes from the published Suno for Dify guide; the account Key controls are shared. It is not Continue authorization screenshots. Copy the raw API token, without `Bearer ` or quotes. An account-management `platform-...` token is not the service token.
 
 ## 3. Put the token in Continue
 

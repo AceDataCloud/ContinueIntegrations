@@ -16,9 +16,7 @@
 
 ![复制 Key 或打开管理](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/get-api-key-en.png)
 
-![创建专用 Key](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png)
-
-上两图为 Ace 已发布账户教程的脱敏截图（来自 SunoDify），不是 Continue 内运行截图。
+上上图为 Ace 已发布账户教程的脱敏截图（来自 SunoDify），不是 Continue 内运行截图。
 
 401 查 Token/过期/加载位置，403 查权限或审核；pending 继续查询原 ID。此独立配置只连接当前服务端点；实际 API 访问仍由 Token 权限控制。
 
