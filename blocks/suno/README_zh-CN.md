@@ -1,5 +1,7 @@
 # Suno
 
+在 `suno_generate_music` 的 `model` 参数中传入 `chirp-v6.1` 或 `chirp-v6.1-wild`。通过 `suno_list_models` 可查看当前型号。
+
 这是 Ace Data Cloud 提供的 Suno 集成，不是 Suno 官方插件。复用现有 [SunoMCP](https://github.com/AceDataCloud/SunoMCP)，没有复制服务代码。
 
 **2026-10-19 状态：独立本地安装文件已发布；未在 Continue Hub 上架。** 当前官方源码已移除 Hub 加载，不能声称搜索 Suno 即可官方安装。
